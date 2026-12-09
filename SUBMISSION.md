@@ -33,7 +33,7 @@ Detail — OpenRouter: D 93 (dread 95, craft 95, AI-spec 92, fresh 88); Groq: D 
 ## Repo
 
 - GitHub: https://github.com/udinudin893/u-jefflie-two-sentence-ai-horror-6a5a2df9
-- Commit sha: (recorded below after push)
+- Commit sha: 2a7c4b3e0e5b87939c3da6e7e5212e83667392f8 (first commit; see build report for final HEAD after this file's own update commit)
 - LICENSE: MIT; README uses live make.fun badges verbatim from the kit template
 
 ## Submission status
